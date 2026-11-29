@@ -1,3 +1,14 @@
+# ── HOUSE TRACKER MARK · HT·CODE·0012·5E2A6F56 ─────────────────────
+# Chais Sabir Kajir Allah Hill the Great
+# SCROLLVERSE · Omnitech1
+# Founder's Seal — 963 Hz Crown Frequency
+# QR Prophet Seal — Twin-Prophet-01
+# Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+# Rose Gold Seal
+# House Tracker: this file is a registered house asset. Use is tracked under
+# the License & Purchase Framework (House Tracker Schedule T).
+# ───────────────────────────────────────────────────────────────────────────
+
 from flask import Flask, render_template, jsonify, request, redirect, session
 from datetime import datetime
 from config import Config
